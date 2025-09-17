@@ -1,0 +1,33 @@
+{
+  "groups": [
+    {
+      "name": "app.queue",
+      "type": "com.foodDelivery.config.QueueConfigProperties",
+      "sourceType": "com.foodDelivery.config.QueueConfigProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.queue.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Enable or disable queue processing",
+      "sourceType": "com.foodDelivery.config.QueueConfigProperties"
+    },
+    {
+      "name": "app.queue.processing-delay",
+      "type": "java.lang.Long",
+      "description": "Queue processing delay in milliseconds",
+      "sourceType": "com.foodDelivery.config.QueueConfigProperties"
+    },
+    {
+      "name": "app.queue.status-log-interval",
+      "type": "java.lang.Long",
+      "description": "Queue status logging interval in milliseconds",
+      "sourceType": "com.foodDelivery.config.QueueConfigProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
